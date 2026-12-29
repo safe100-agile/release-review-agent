@@ -59,7 +59,7 @@ DOCUMENTS = """
 
 LIMITS = """
 - A prototype. All companies, people and figures are fictional.
-- Results so far come from two example releases, so they don't show how reliable it is.
+- Results so far come from three example releases, so they don't show how reliable it is.
 - It is not yet connected to any source system. The summaries are prepared by hand as example data.
 - The checks are only as good as the summaries. A live version must keep each one traceable to its original document.
 - The login is simple, and everyone who signs in can record decisions.

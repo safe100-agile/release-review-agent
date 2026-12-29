@@ -1,4 +1,4 @@
-"""Changes one thing at a time in CT-001, then checks CT-002, and confirms the checker reacts correctly."""
+"""Changes one thing at a time in CT-001, then checks CT-002 and CT-003, and confirms the checker reacts correctly."""
 import re
 from pathlib import Path
 from fact_checker import check
@@ -26,6 +26,7 @@ cases = [
  ("Low risk, no fairness test", sub(sub(clean, "**Risk level:** HIGH", "**Risk level:** LOW"),
     "| AC6 | Largest difference was 1.8 percentage points | Pass |\n", ""), {"4"}, False),
  ("CT-002, weak evidence code cannot see", Path("CT-002 Release Pack.md").read_text(), set(), False),
+ ("CT-003, clean release", Path("CT-003 Release Pack.md").read_text(), set(), False),
 ]
 bad = 0
 for name, text, fails, hold in cases:

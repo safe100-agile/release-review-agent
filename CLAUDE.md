@@ -29,8 +29,9 @@ Not built yet: a check, for MEDIUM and HIGH risk, that customers or claims can b
 - `CT-001 Answer Key.md`: expected answer. The agent must never read this file during a review.
 - `CT-002 Release Pack.md`: second synthetic release (all present and passed, but fairness tested for age band only)
 - `CT-002 Answer Key.md`: expected answer. The agent must never read this file during a review.
+- `CT-003 Release Pack.md`: third synthetic release, clean (expected GO). Its answer key is `CT-003 Answer Key.md`; the agent must never read it.
 - `fact_checker.py`: part 1, facts only. Run: `python3 fact_checker.py "CT-001 Release Pack.md"`
-- `test_fact_checker.py`: 13 cases. Run it after every change.
+- `test_fact_checker.py`: 14 cases. Run it after every change.
 - `app.py`: review screen (Streamlit). Run: `python -m streamlit run app.py`
 - `reviewer.py`: part 2, Claude judges evidence quality (rules 3, 5, 7, 9, 10, 11). Each run is billed.
 - `test_reviewer.py`: 5 cases, no API call. Run it after changing `reviewer.py`.
