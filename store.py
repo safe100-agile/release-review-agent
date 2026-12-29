@@ -138,7 +138,7 @@ def audit_trail():
         rows = con.execute("""
             SELECT time, release_id, 'Recommendation' AS type,
                    CASE WHEN EXISTS (SELECT 1 FROM findings f WHERE f.check_id = checks.id AND f.reason LIKE 'Claude:%')
-                        THEN 'Fact checker and Claude' ELSE 'Fact checker' END AS by_whom,
+                        THEN 'This application and Claude' ELSE 'This application' END AS by_whom,
                    recommendation, '' AS decision, '' AS agreement, '' AS reason, 0 AS step, id
             FROM checks
             UNION ALL

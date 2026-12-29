@@ -35,6 +35,7 @@ Not built yet: a check, for MEDIUM and HIGH risk, that customers or claims can b
 - `reviewer.py`: part 2, Claude judges evidence quality (rules 3, 5, 7, 9, 10, 11). Each run is billed.
 - `test_reviewer.py`: 5 cases, no API call. Run it after changing `reviewer.py`.
 - `auth.py`: login for the screen. Add a user: `python auth.py`. Passwords are kept only as salted codes in `.streamlit/secrets.toml`.
+- `guide.py`: the "How it works" screen for new users. Keep it in step with the rules and process.
 - `store.py`: all database code (SQLite, `release_review.db`). Audit records can only be added.
 
 ## Status

@@ -1,6 +1,6 @@
 """Release Review Agent: review screen.
 
-Three screens: release list, release review and audit log.
+Four screens: how it works, release list, release review and audit log.
 The fact checker and Claude recommend. The named Go-Live Approver decides.
 
 Run: python -m streamlit run app.py
@@ -12,6 +12,7 @@ import anthropic
 import streamlit as st
 
 import auth
+import guide
 import reviewer
 import store
 from fact_checker import RULES, check, split_documents
@@ -166,14 +167,16 @@ st.set_page_config(page_title="Release Review Agent", layout="wide")
 user = require_login()
 st.sidebar.title("Release Review Agent")
 st.sidebar.caption("Meridian Shield Insurance (fictional). Prototype on synthetic data.")
-screen = st.sidebar.radio("Screen", ["Release list", "Release review", "Audit log"])
+screen = st.sidebar.radio("Screen", ["How it works", "Release list", "Release review", "Audit log"])
 st.sidebar.write(f"Signed in as **{user}**")
 if st.sidebar.button("Sign out"):
     st.session_state.clear()
     st.rerun()
 releases = load_releases()
 
-if screen == "Release list":
+if screen == "How it works":
+    guide.how_it_works()
+elif screen == "Release list":
     release_list(releases)
 elif screen == "Release review":
     release_review(releases)
