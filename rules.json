@@ -1,0 +1,15 @@
+{
+  "rules": {
+    "1":  {"name": "Named business owner",                "hold_for": ["LOW","MEDIUM","HIGH"], "checklist": "Business owner named"},
+    "2":  {"name": "Risk rated",                          "hold_for": ["LOW","MEDIUM","HIGH"], "checklist": "Risk assessed"},
+    "3":  {"name": "Evidence supports the risk rating",   "hold_for": [], "judgement": true},
+    "4":  {"name": "Every requirement has a passed test", "hold_for": []},
+    "5":  {"name": "Tests really cover the requirements", "hold_for": [], "judgement": true},
+    "6":  {"name": "Customer data use approved",          "hold_for": ["LOW","MEDIUM","HIGH"], "checklist": "Data use approved"},
+    "7":  {"name": "Fairness tested",                     "hold_for": ["HIGH"], "applies_to": ["HIGH"], "checklist": "Fairness tested"},
+    "8":  {"name": "No change since approval",            "hold_for": ["LOW","MEDIUM","HIGH"], "checklist": "Model approved"},
+    "9":  {"name": "Human override and rollback",         "hold_for": ["LOW","MEDIUM","HIGH"], "checklist": "Override and rollback ready"},
+    "10": {"name": "Monitoring and incident owner",       "hold_for": [], "checklist": "Monitoring ready"},
+    "11": {"name": "Security tested, no serious finding open", "hold_for": ["LOW","MEDIUM","HIGH"], "checklist": "Security tested"}
+  }
+}
